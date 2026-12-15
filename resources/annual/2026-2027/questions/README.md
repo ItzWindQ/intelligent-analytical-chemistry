@@ -31,7 +31,7 @@
 
 **G05 拉曼弱峰传承题组（合成数据，共 10 分）**
 
-<a href="./code/ch05_exercises/raman.csv" download>初始数据</a> · <a href="./code/ch05_exercises/raman.html" target="_blank" rel="noopener">选点实验</a> · [任务与关联 PR](https://github.com/Oaham725/intelligent-analytical-chemistry/issues/41)
+<a href="./code/ch05_exercises/raman.csv" download>初始数据</a> · <a href="./code/ch05_exercises/raman.html" target="_blank" rel="noopener">选点实验</a> · [任务 Issue #41](https://github.com/Oaham725/intelligent-analytical-chemistry/issues/41) · [贡献 PR #42](https://github.com/Oaham725/intelligent-analytical-chemistry/pull/42)
 
 **一、单因素路线为什么走向不同终点？（计算与诊断，4 分）**
 
